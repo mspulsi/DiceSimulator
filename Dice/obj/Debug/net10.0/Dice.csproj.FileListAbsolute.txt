@@ -1,0 +1,14 @@
+/Users/mspul/RiderProjects/Dice/Dice/bin/Debug/net10.0/Dice
+/Users/mspul/RiderProjects/Dice/Dice/bin/Debug/net10.0/Dice.deps.json
+/Users/mspul/RiderProjects/Dice/Dice/bin/Debug/net10.0/Dice.runtimeconfig.json
+/Users/mspul/RiderProjects/Dice/Dice/bin/Debug/net10.0/Dice.dll
+/Users/mspul/RiderProjects/Dice/Dice/bin/Debug/net10.0/Dice.pdb
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.AssemblyInfoInputs.cache
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.AssemblyInfo.cs
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.csproj.CoreCompileInputs.cache
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.dll
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/refint/Dice.dll
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.pdb
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/Dice.genruntimeconfig.cache
+/Users/mspul/RiderProjects/Dice/Dice/obj/Debug/net10.0/ref/Dice.dll
